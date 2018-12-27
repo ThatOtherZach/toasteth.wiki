@@ -1,4 +1,3 @@
-# Solidity Smart Contract Functions
 ## Introduction
 What follows is a function by function breakdown of the solidity smart contact created for the ToastETH project. For the full smart contact see here: URL_TBD. Please note this is a generic breakdown intended for usage of the smart contract, more more in-depth breakdowns please read the official Solidity Documentations (v0.4.18). If you are looking for the server side javascript, the code that controls the toaster, see here: URL_TBD.
 
